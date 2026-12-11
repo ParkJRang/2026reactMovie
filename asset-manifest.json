@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/2026reactMovie/static/css/main.8d9b4c3c.css",
+    "main.js": "/2026reactMovie/static/js/main.6019abfb.js",
+    "static/media/loader.jpg": "/2026reactMovie/static/media/loader.b749298e197933dce209.jpg",
+    "static/media/logo_YTS.svg": "/2026reactMovie/static/media/logo_YTS.338c0346d804c099f05cbcd2efaa49ab.svg",
+    "index.html": "/2026reactMovie/index.html",
+    "main.8d9b4c3c.css.map": "/2026reactMovie/static/css/main.8d9b4c3c.css.map",
+    "main.6019abfb.js.map": "/2026reactMovie/static/js/main.6019abfb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8d9b4c3c.css",
+    "static/js/main.6019abfb.js"
+  ]
+}
